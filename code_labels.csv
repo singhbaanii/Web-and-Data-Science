@@ -1,0 +1,896 @@
+variable,code,label
+SEX,1,Male
+SEX,2,Female
+SEX,9,NIU
+STATEFIP,1,Alabama
+STATEFIP,2,Alaska
+STATEFIP,4,Arizona
+STATEFIP,5,Arkansas
+STATEFIP,6,California
+STATEFIP,8,Colorado
+STATEFIP,9,Connecticut
+STATEFIP,10,Delaware
+STATEFIP,11,District of Columbia
+STATEFIP,12,Florida
+STATEFIP,13,Georgia
+STATEFIP,15,Hawaii
+STATEFIP,16,Idaho
+STATEFIP,17,Illinois
+STATEFIP,18,Indiana
+STATEFIP,19,Iowa
+STATEFIP,20,Kansas
+STATEFIP,21,Kentucky
+STATEFIP,22,Louisiana
+STATEFIP,23,Maine
+STATEFIP,24,Maryland
+STATEFIP,25,Massachusetts
+STATEFIP,26,Michigan
+STATEFIP,27,Minnesota
+STATEFIP,28,Mississippi
+STATEFIP,29,Missouri
+STATEFIP,30,Montana
+STATEFIP,31,Nebraska
+STATEFIP,32,Nevada
+STATEFIP,33,New Hampshire
+STATEFIP,34,New Jersey
+STATEFIP,35,New Mexico
+STATEFIP,36,New York
+STATEFIP,37,North Carolina
+STATEFIP,38,North Dakota
+STATEFIP,39,Ohio
+STATEFIP,40,Oklahoma
+STATEFIP,41,Oregon
+STATEFIP,42,Pennsylvania
+STATEFIP,44,Rhode Island
+STATEFIP,45,South Carolina
+STATEFIP,46,South Dakota
+STATEFIP,47,Tennessee
+STATEFIP,48,Texas
+STATEFIP,49,Utah
+STATEFIP,50,Vermont
+STATEFIP,51,Virginia
+STATEFIP,53,Washington
+STATEFIP,54,West Virginia
+STATEFIP,55,Wisconsin
+STATEFIP,56,Wyoming
+STATEFIP,61,Maine-New Hampshire-Vermont
+STATEFIP,65,Montana-Idaho-Wyoming
+STATEFIP,68,Alaska-Hawaii
+STATEFIP,69,Nebraska-North Dakota-South Dakota
+STATEFIP,70,Maine-Massachusetts-New Hampshire-Rhode Island-Vermont
+STATEFIP,71,Michigan-Wisconsin
+STATEFIP,72,Minnesota-Iowa
+STATEFIP,73,Nebraska-North Dakota-South Dakota-Kansas
+STATEFIP,74,Delaware-Virginia
+STATEFIP,75,North Carolina-South Carolina
+STATEFIP,76,Alabama-Mississippi
+STATEFIP,77,Arkansas-Oklahoma
+STATEFIP,78,Arizona-New Mexico-Colorado
+STATEFIP,79,Idaho-Wyoming-Utah-Montana-Nevada
+STATEFIP,80,Alaska-Washington-Hawaii
+STATEFIP,81,New Hampshire-Maine-Vermont-Rhode Island
+STATEFIP,83,South Carolina-Georgia
+STATEFIP,84,Kentucky-Tennessee
+STATEFIP,85,Arkansas-Louisiana-Oklahoma
+STATEFIP,87,Iowa-N Dakota-S Dakota-Nebraska-Kansas-Minnesota-Missouri
+STATEFIP,88,Washington-Oregon-Alaska-Hawaii
+STATEFIP,89,Montana-Wyoming-Colorado-New Mexico-Utah-Nevada-Arizona
+STATEFIP,90,Delaware-Maryland-Virginia-West Virginia
+STATEFIP,99,State not identified
+RACE,100,White
+RACE,200,Black
+RACE,300,American Indian/Aleut/Eskimo
+RACE,650,Asian or Pacific Islander
+RACE,651,Asian only
+RACE,652,Hawaiian/Pacific Islander only
+RACE,700,"Other (single) race, n.e.c."
+RACE,801,White-Black
+RACE,802,White-American Indian
+RACE,803,White-Asian
+RACE,804,White-Hawaiian/Pacific Islander
+RACE,805,Black-American Indian
+RACE,806,Black-Asian
+RACE,807,Black-Hawaiian/Pacific Islander
+RACE,808,American Indian-Asian
+RACE,809,Asian-Hawaiian/Pacific Islander
+RACE,810,White-Black-American Indian
+RACE,811,White-Black-Asian
+RACE,812,White-American Indian-Asian
+RACE,813,White-Asian-Hawaiian/Pacific Islander
+RACE,814,White-Black-American Indian-Asian
+RACE,815,American Indian-Hawaiian/Pacific Islander
+RACE,816,White-Black--Hawaiian/Pacific Islander
+RACE,817,White-American Indian-Hawaiian/Pacific Islander
+RACE,818,Black-American Indian-Asian
+RACE,819,White-American Indian-Asian-Hawaiian/Pacific Islander
+RACE,820,"Two or three races, unspecified"
+RACE,830,"Four or five races, unspecified"
+RACE,999,Blank
+MARST,1,"Married, spouse present"
+MARST,2,"Married, spouse absent"
+MARST,3,Separated
+MARST,4,Divorced
+MARST,5,Widowed
+MARST,6,Never married/single
+MARST,7,Widowed or Divorced
+MARST,9,NIU
+CLASSWKR,0,NIU
+CLASSWKR,10,Self-employed
+CLASSWKR,13,"Self-employed, not incorporated"
+CLASSWKR,14,"Self-employed, incorporated"
+CLASSWKR,20,Works for wages or salary
+CLASSWKR,21,"Wage/salary, private"
+CLASSWKR,22,"Private, for profit"
+CLASSWKR,23,"Private, nonprofit"
+CLASSWKR,24,"Wage/salary, government"
+CLASSWKR,25,Federal government employee
+CLASSWKR,26,Armed forces
+CLASSWKR,27,State government employee
+CLASSWKR,28,Local government employee
+CLASSWKR,29,Unpaid family worker
+CLASSWKR,99,Missing/Unknown
+EDUC,0,NIU or no schooling
+EDUC,1,NIU or blank
+EDUC,2,None or preschool
+EDUC,10,"Grades 1, 2, 3, or 4"
+EDUC,11,Grade 1
+EDUC,12,Grade 2
+EDUC,13,Grade 3
+EDUC,14,Grade 4
+EDUC,20,Grades 5 or 6
+EDUC,21,Grade 5
+EDUC,22,Grade 6
+EDUC,30,Grades 7 or 8
+EDUC,31,Grade 7
+EDUC,32,Grade 8
+EDUC,40,Grade 9
+EDUC,50,Grade 10
+EDUC,60,Grade 11
+EDUC,70,Grade 12
+EDUC,71,"12th grade, no diploma"
+EDUC,72,"12th grade, diploma unclear"
+EDUC,73,High school diploma or equivalent
+EDUC,80,1 year of college
+EDUC,81,Some college but no degree
+EDUC,90,2 years of college
+EDUC,91,"Associate's degree, occupational/vocational program"
+EDUC,92,"Associate's degree, academic program"
+EDUC,100,3 years of college
+EDUC,110,4 years of college
+EDUC,111,Bachelor's degree
+EDUC,120,5+ years of college
+EDUC,121,5 years of college
+EDUC,122,6+ years of college
+EDUC,123,Master's degree
+EDUC,124,Professional school degree
+EDUC,125,Doctorate degree
+EDUC,999,Missing/Unknown
+IND90LY,0,NIU
+IND90LY,10,"Agricultural production, crops"
+IND90LY,11,"Agricultural production, livestock"
+IND90LY,12,Veterinary services
+IND90LY,20,Landscape and horticultural services
+IND90LY,30,"Agricultural services, n.e.c."
+IND90LY,31,Forestry
+IND90LY,32,"Fishing, hunting, and trapping"
+IND90LY,40,Metal mining
+IND90LY,41,Coal mining
+IND90LY,42,Oil and gas extraction
+IND90LY,50,"Nonmetallic mining and quarrying, except fuels"
+IND90LY,60,All construction
+IND90LY,100,Meat products
+IND90LY,101,Dairy products
+IND90LY,102,"Canned, frozen, and preserved fruits and vegetables"
+IND90LY,110,Grain mill products
+IND90LY,111,Bakery products
+IND90LY,112,Sugar and confectionery products
+IND90LY,120,Beverage industries
+IND90LY,121,Misc. food preparations and kindred products
+IND90LY,122,"Food industries, n.s."
+IND90LY,130,Tobacco manufactures
+IND90LY,132,Knitting mills
+IND90LY,140,"Dyeing and finishing textiles, except wool and knit goods"
+IND90LY,141,Carpets and rugs
+IND90LY,142,"Yarn, thread, and fabric mills"
+IND90LY,150,Miscellaneous textile mill products
+IND90LY,151,"Apparel and accessories, except knit"
+IND90LY,152,Miscellaneous fabricated textile products
+IND90LY,160,"Pulp, paper, and paperboard mills"
+IND90LY,161,Miscellaneous paper and pulp products
+IND90LY,162,Paperboard containers and boxes
+IND90LY,171,Newspaper publishing and printing
+IND90LY,172,"Printing, publishing, and allied industries, except newspapers"
+IND90LY,180,"Plastics, synthetics, and resins"
+IND90LY,181,Drugs
+IND90LY,182,Soaps and cosmetics
+IND90LY,190,"Paints, varnishes, and related products"
+IND90LY,191,Agricultural chemicals
+IND90LY,192,Industrial and miscellaneous chemicals
+IND90LY,200,Petroleum refining
+IND90LY,201,Miscellaneous petroleum and coal products
+IND90LY,210,Tires and inner tubes
+IND90LY,211,"Other rubber products, and plastics footwear and belting"
+IND90LY,212,Miscellaneous plastics products
+IND90LY,220,Leather tanning and finishing
+IND90LY,221,"Footwear, except rubber and plastic"
+IND90LY,222,"Leather products, except footwear"
+IND90LY,229,"Manufacturing, non-durable - allocated"
+IND90LY,230,Logging
+IND90LY,231,"Sawmills, planing mills, and millwork"
+IND90LY,232,Wood buildings and mobile homes
+IND90LY,241,Miscellaneous wood products
+IND90LY,242,Furniture and fixtures
+IND90LY,250,Glass and glass products
+IND90LY,251,"Cement, concrete, gypsum, and plaster products"
+IND90LY,252,Structural clay products
+IND90LY,261,Pottery and related products
+IND90LY,262,Misc. nonmetallic mineral and stone products
+IND90LY,270,"Blast furnaces, steelworks, rolling and finishing mills"
+IND90LY,271,Iron and steel foundries
+IND90LY,272,Primary aluminum industries
+IND90LY,280,Other primary metal industries
+IND90LY,281,"Cutlery, handtools, and general hardware"
+IND90LY,282,Fabricated structural metal products
+IND90LY,290,Screw machine products
+IND90LY,291,Metal forgings and stampings
+IND90LY,292,Ordnance
+IND90LY,300,Miscellaneous fabricated metal products
+IND90LY,301,"Metal industries, n.s."
+IND90LY,310,Engines and turbines
+IND90LY,311,Farm machinery and equipment
+IND90LY,312,Construction and material handling machines
+IND90LY,320,Metalworking machinery
+IND90LY,321,Office and accounting machines
+IND90LY,322,Computers and related equipment
+IND90LY,331,"Machinery, except electrical, n.e.c."
+IND90LY,332,"Machinery, n.s."
+IND90LY,340,Household appliances
+IND90LY,341,"Radio, TV, and communication equipment"
+IND90LY,342,"Electrical machinery, equipment, and supplies, n.e.c."
+IND90LY,350,"Electrical machinery, equipment, and supplies, n.s."
+IND90LY,351,Motor vehicles and motor vehicle equipment
+IND90LY,352,Aircraft and parts
+IND90LY,360,Ship and boat building and repairing
+IND90LY,361,Railroad locomotives and equipment
+IND90LY,362,"Guided missiles, space vehicles, and parts"
+IND90LY,370,Cycles and miscellaneous transportation equipment
+IND90LY,371,Scientific and controlling instruments
+IND90LY,372,"Medical, dental, and optical instruments and supplies"
+IND90LY,380,Photographic equipment and supplies
+IND90LY,381,"Watches, clocks, and clockwork operated devices"
+IND90LY,390,"Toys, amusement, and sporting goods"
+IND90LY,391,Miscellaneous manufacturing industries
+IND90LY,392,"Manufacturing industries, n.s."
+IND90LY,400,Railroads
+IND90LY,401,Bus service and urban transit
+IND90LY,402,Taxicab service
+IND90LY,410,Trucking service
+IND90LY,411,Warehousing and storage
+IND90LY,412,U.S. Postal Service
+IND90LY,420,Water transportation
+IND90LY,421,Air transportation
+IND90LY,422,"Pipe lines, except natural gas"
+IND90LY,432,Services incidental to transportation
+IND90LY,440,Radio and television broadcasting and cable
+IND90LY,441,Wired communications
+IND90LY,442,Telegraph and miscellaneous communications services
+IND90LY,450,Electric light and power
+IND90LY,451,Gas and steam supply systems
+IND90LY,452,"Electric and gas, and other combinations"
+IND90LY,470,Water supply and irrigation
+IND90LY,471,Sanitary services
+IND90LY,472,"Utilities, n.s."
+IND90LY,500,Motor vehicles and equipment
+IND90LY,501,Furniture and home furnishings
+IND90LY,502,Lumber and construction materials
+IND90LY,510,Professional and commercial equipment and supplies
+IND90LY,511,"Metals and minerals, except petroleum"
+IND90LY,512,Electrical goods
+IND90LY,521,"Hardware, plumbing and heating supplies"
+IND90LY,530,"Machinery, equipment, and supplies"
+IND90LY,531,Scrap and waste materials
+IND90LY,532,"Miscellaneous wholesale, durable goods"
+IND90LY,540,Paper and paper products
+IND90LY,541,"Drugs, chemicals, and allied products"
+IND90LY,542,"Apparel, fabrics, and notions"
+IND90LY,550,Groceries and related products
+IND90LY,551,Farm-product raw materials
+IND90LY,552,Petroleum products
+IND90LY,560,Alcoholic beverages
+IND90LY,561,Farm supplies
+IND90LY,562,"Miscellaneous wholesale, nondurable goods"
+IND90LY,571,"Wholesale trade, n.s."
+IND90LY,580,Lumber and building material retailing
+IND90LY,581,Hardware stores
+IND90LY,582,Retail nurseries and garden stores
+IND90LY,590,Mobile home dealers
+IND90LY,591,Department stores
+IND90LY,592,Variety stores
+IND90LY,600,Miscellaneous general merchandise stores
+IND90LY,601,Grocery stores
+IND90LY,602,Dairy products stores
+IND90LY,610,Retail bakeries
+IND90LY,611,"Food stores, n.e.c."
+IND90LY,612,Motor vehicle dealers
+IND90LY,620,Auto and home supply stores
+IND90LY,621,Gasoline service stations
+IND90LY,622,Miscellaneous vehicle dealers
+IND90LY,623,"Apparel and accessory stores, except shoe"
+IND90LY,630,Shoe stores
+IND90LY,631,Furniture and home furnishings stores
+IND90LY,632,Household appliance stores
+IND90LY,633,"Radio, TV, and computer stores"
+IND90LY,640,Music stores
+IND90LY,641,Eating and drinking places
+IND90LY,642,Drug stores
+IND90LY,650,Liquor stores
+IND90LY,651,"Sporting goods, bicycles, and hobby stores"
+IND90LY,652,Book and stationery stores
+IND90LY,660,Jewelry stores
+IND90LY,661,"Gift, novelty, and souvenir shops"
+IND90LY,662,"Sewing, needlework, and piece goods stores"
+IND90LY,663,Catalog and mail order houses
+IND90LY,670,Vending machine operators
+IND90LY,671,Direct selling establishments
+IND90LY,672,Fuel dealers
+IND90LY,681,Retail florists
+IND90LY,682,Miscellaneous retail stores
+IND90LY,691,"Retail trade, n.s."
+IND90LY,700,Banking
+IND90LY,701,"Savings institutions, including credit unions"
+IND90LY,702,"Credit agencies, n.e.c."
+IND90LY,710,"Security, commodity brokerage, and investment companies"
+IND90LY,711,Insurance
+IND90LY,712,"Real estate, including real estate-insurance offices"
+IND90LY,721,Advertising
+IND90LY,722,Services to dwellings and other buildings
+IND90LY,731,Personnel supply services
+IND90LY,732,Computer and data processing services
+IND90LY,740,Detective and protective services
+IND90LY,741,"Business services, n.e.c."
+IND90LY,742,"Automotive rental and leasing, without drivers"
+IND90LY,750,Automobile parking and carwashes
+IND90LY,751,Automotive repair and related services
+IND90LY,752,Electrical repair shops
+IND90LY,760,Miscellaneous repair services
+IND90LY,761,Private households
+IND90LY,762,Hotels and motels
+IND90LY,770,"Lodging places, except hotels and motels"
+IND90LY,771,"Laundry, cleaning, and garment services"
+IND90LY,772,Beauty shops
+IND90LY,780,Barber shops
+IND90LY,781,Funeral service and crematories
+IND90LY,782,Shoe repair shops
+IND90LY,790,Dressmaking shops
+IND90LY,791,Miscellaneous personal services
+IND90LY,800,Theaters and motion pictures
+IND90LY,801,Video tape rental
+IND90LY,802,Bowling centers
+IND90LY,810,Miscellaneous entertainment and recreation services
+IND90LY,812,Offices and clinics of physicians
+IND90LY,820,Offices and clinics of dentists
+IND90LY,821,Offices and clinics of chiropractors
+IND90LY,822,Offices and clinics of optometrists
+IND90LY,830,"Offices and clinics of health practitioners, n.e.c."
+IND90LY,831,Hospitals
+IND90LY,832,Nursing and personal care facilities
+IND90LY,840,"Health services, n.e.c."
+IND90LY,841,Legal services
+IND90LY,842,Elementary and secondary schools
+IND90LY,850,Colleges and universities
+IND90LY,851,Vocational schools
+IND90LY,852,Libraries
+IND90LY,860,"Educational services, n.e.c."
+IND90LY,861,Job training and vocational rehabilitation services
+IND90LY,862,Child day care services
+IND90LY,863,Family child care homes
+IND90LY,870,"Residential care facilities, without nursing"
+IND90LY,871,"Social services, n.e.c."
+IND90LY,872,"Museums, art galleries, and zoos"
+IND90LY,873,Labor unions
+IND90LY,880,Religious organizations
+IND90LY,881,"Membership organizations, n.e.c."
+IND90LY,882,"Engineering, architectural, and surveying services"
+IND90LY,890,"Accounting, auditing, and bookkeeping services"
+IND90LY,891,"Research, development, and testing services"
+IND90LY,892,Management and public relations services
+IND90LY,893,Miscellaneous professional and related services
+IND90LY,900,Executive and legislative offices
+IND90LY,901,"General government, n.e.c."
+IND90LY,910,"Justice, public order, and safety"
+IND90LY,921,"Public finance, taxation, and monetary policy"
+IND90LY,922,Administration of human resources programs
+IND90LY,930,Administration of environmental quality and housing programs
+IND90LY,931,Administration of economic programs
+IND90LY,932,National security and international affairs
+IND90LY,940,Army
+IND90LY,941,Air Force
+IND90LY,942,Navy
+IND90LY,950,Marines
+IND90LY,951,Coast Guard
+IND90LY,952,"Armed Forces, branch not specified"
+IND90LY,960,Military Reserves or National Guard
+IND90LY,998,Unknown
+OCC10LY,10,Chief executives and legislators
+OCC10LY,20,General and Operations Managers
+OCC10LY,40,Advertising and Promotions Managers
+OCC10LY,50,Marketing and Sales Managers
+OCC10LY,60,Public Relations and Fundraising Managers
+OCC10LY,100,Administrative Services Managers
+OCC10LY,110,Computer and Information Systems Managers
+OCC10LY,120,Financial Managers
+OCC10LY,135,Compensation and benefits managers
+OCC10LY,136,Human Resources Managers
+OCC10LY,137,Training and development managers
+OCC10LY,140,Industrial Production Managers
+OCC10LY,150,Purchasing Managers
+OCC10LY,160,"Transportation, Storage, and Distribution Managers"
+OCC10LY,205,"Farmers, Ranchers, and Other Agricultural Managers"
+OCC10LY,220,Construction Managers
+OCC10LY,230,Education Administrators
+OCC10LY,300,Architectural and Engineering Managers
+OCC10LY,310,Food Service Managers
+OCC10LY,330,Gaming Managers
+OCC10LY,340,Lodging Managers
+OCC10LY,350,Medical and Health Services Managers
+OCC10LY,360,Natural Sciences Managers
+OCC10LY,410,"Property, Real Estate, and Community Association Managers"
+OCC10LY,420,Social and Community Service Managers
+OCC10LY,425,Emergency management directors
+OCC10LY,430,"Miscellaneous managers, including funeral service managers and postmasters and mail superintendents"
+OCC10LY,500,"Agents and Business Managers of Artists, Performers, and Athletes"
+OCC10LY,510,"Buyers and Purchasing Agents, Farm Products"
+OCC10LY,520,"Wholesale and Retail Buyers, Except Farm Products"
+OCC10LY,530,"Purchasing Agents, Except Wholesale, Retail, and Farm Products"
+OCC10LY,540,"Claims Adjusters, Appraisers, Examiners, and Investigators"
+OCC10LY,565,Compliance Officers
+OCC10LY,600,Cost Estimators
+OCC10LY,630,Human Resources Workers
+OCC10LY,640,"Compensation, benefits, and job analysis specialists"
+OCC10LY,650,Training and development specialists
+OCC10LY,700,Logisticians
+OCC10LY,710,Management Analysts
+OCC10LY,725,"Meeting, Convention, and Event Planners"
+OCC10LY,726,Fundraisers
+OCC10LY,735,Market Research Analysts and Marketing Specialists
+OCC10LY,740,"Business Operations Specialists, All Other"
+OCC10LY,800,Accountants and Auditors
+OCC10LY,810,Appraisers and Assessors of Real Estate
+OCC10LY,820,Budget Analysts
+OCC10LY,830,Credit Analysts
+OCC10LY,840,Financial Analysts
+OCC10LY,850,Personal Financial Advisors
+OCC10LY,860,Insurance Underwriters
+OCC10LY,900,Financial Examiners
+OCC10LY,910,Credit Counselors and Loan Officers
+OCC10LY,930,"Tax Examiners and Collectors, and Revenue Agents"
+OCC10LY,940,Tax Preparers
+OCC10LY,950,"Financial Specialists, All Other"
+OCC10LY,1005,Computer and information research scientists
+OCC10LY,1006,Computer Systems Analysts
+OCC10LY,1007,Information security analysts
+OCC10LY,1010,Computer Programmers
+OCC10LY,1020,"Software Developers, Applications and Systems Software"
+OCC10LY,1030,Web Developers
+OCC10LY,1050,Computer Support Specialists
+OCC10LY,1060,Database Administrators
+OCC10LY,1105,Network and Computer Systems Administrators
+OCC10LY,1106,Computer network architects
+OCC10LY,1107,"Computer occupations, all other"
+OCC10LY,1200,Actuaries
+OCC10LY,1220,Operations Research Analysts
+OCC10LY,1240,"Miscellaneous mathematical science occupations, including mathematicians and statisticians"
+OCC10LY,1300,"Architects, Except Naval"
+OCC10LY,1310,"Surveyors, Cartographers, and Photogrammetrists"
+OCC10LY,1320,Aerospace Engineers
+OCC10LY,1340,Biomedical and agricultural engineers
+OCC10LY,1350,Chemical Engineers
+OCC10LY,1360,Civil Engineers
+OCC10LY,1400,Computer Hardware Engineers
+OCC10LY,1410,Electrical and Electronics Engineers
+OCC10LY,1420,Environmental Engineers
+OCC10LY,1430,"Industrial Engineers, including Health and Safety"
+OCC10LY,1440,Marine Engineers and Naval Architects
+OCC10LY,1450,Materials Engineers
+OCC10LY,1460,Mechanical Engineers
+OCC10LY,1520,"Petroleum, mining and geological engineers, including mining safety engineers"
+OCC10LY,1530,"Miscellaneous engineers, including nuclear engineers"
+OCC10LY,1540,Drafters
+OCC10LY,1550,"Engineering Technicians, Except Drafters"
+OCC10LY,1560,Surveying and Mapping Technicians
+OCC10LY,1600,Agricultural and Food Scientists
+OCC10LY,1610,Biological Scientists
+OCC10LY,1640,Conservation Scientists and Foresters
+OCC10LY,1650,"Medical scientists, and life scientists, all other"
+OCC10LY,1700,Astronomers and Physicists
+OCC10LY,1710,Atmospheric and Space Scientists
+OCC10LY,1720,Chemists and Materials Scientists
+OCC10LY,1740,Environmental Scientists and Geoscientists
+OCC10LY,1760,"Physical Scientists, All Other"
+OCC10LY,1800,Economists
+OCC10LY,1820,Psychologists
+OCC10LY,1840,Urban and Regional Planners
+OCC10LY,1860,"Miscellaneous social scientists, including survey researchers and sociologists"
+OCC10LY,1900,Agricultural and Food Science Technicians
+OCC10LY,1910,Biological Technicians
+OCC10LY,1920,Chemical Technicians
+OCC10LY,1930,"Geological and petroleum technicians, and nuclear technicians"
+OCC10LY,1965,"Miscellaneous life, physical, and social science technicians, including social science research assistants"
+OCC10LY,2000,Counselors
+OCC10LY,2010,Social Workers
+OCC10LY,2015,Probation officers and correctional treatment specialists
+OCC10LY,2016,Social and human service assistants
+OCC10LY,2025,"Miscellaneous community and social service specialists, including health educators and community health workers"
+OCC10LY,2040,Clergy
+OCC10LY,2050,"Directors, Religious Activities and Education"
+OCC10LY,2060,"Religious Workers, All Other"
+OCC10LY,2100,"Lawyers, and judges, magistrates, and other judicial workers"
+OCC10LY,2105,Judicial law clerks
+OCC10LY,2145,Paralegals and Legal Assistants
+OCC10LY,2160,Miscellaneous Legal Support Workers
+OCC10LY,2200,Postsecondary Teachers
+OCC10LY,2300,Preschool and Kindergarten Teachers
+OCC10LY,2310,Elementary and Middle School Teachers
+OCC10LY,2320,Secondary School Teachers
+OCC10LY,2330,Special Education Teachers
+OCC10LY,2340,Other Teachers and Instructors
+OCC10LY,2400,"Archivists, Curators, and Museum Technicians"
+OCC10LY,2430,Librarians
+OCC10LY,2440,Library Technicians
+OCC10LY,2540,Teacher Assistants
+OCC10LY,2550,"Other Education, Training, and Library Workers"
+OCC10LY,2600,Artists and Related Workers
+OCC10LY,2630,Designers
+OCC10LY,2700,Actors
+OCC10LY,2710,Producers and Directors
+OCC10LY,2720,"Athletes, Coaches, Umpires, and Related Workers"
+OCC10LY,2740,Dancers and Choreographers
+OCC10LY,2750,"Musicians, Singers, and Related Workers"
+OCC10LY,2760,"Entertainers and Performers, Sports and Related Workers, All Other"
+OCC10LY,2800,Announcers
+OCC10LY,2810,"News Analysts, Reporters and Correspondents"
+OCC10LY,2825,Public Relations Specialists
+OCC10LY,2830,Editors
+OCC10LY,2840,Technical Writers
+OCC10LY,2850,Writers and Authors
+OCC10LY,2860,Miscellaneous Media and Communication Workers
+OCC10LY,2900,"Broadcast and sound engineering technicians and radio operators, and media and communication equipment workers, all other"
+OCC10LY,2910,Photographers
+OCC10LY,2920,"Television, Video, and Motion Picture Camera Operators and Editors"
+OCC10LY,3000,Chiropractors
+OCC10LY,3010,Dentists
+OCC10LY,3030,Dietitians and Nutritionists
+OCC10LY,3040,Optometrists
+OCC10LY,3050,Pharmacists
+OCC10LY,3060,Physicians and Surgeons
+OCC10LY,3110,Physician Assistants
+OCC10LY,3120,Podiatrists
+OCC10LY,3140,Audiologists
+OCC10LY,3150,Occupational Therapists
+OCC10LY,3160,Physical Therapists
+OCC10LY,3200,Radiation Therapists
+OCC10LY,3210,Recreational Therapists
+OCC10LY,3220,Respiratory Therapists
+OCC10LY,3230,Speech-Language Pathologists
+OCC10LY,3245,"Other therapists, including exercise physiologists"
+OCC10LY,3250,Veterinarians
+OCC10LY,3255,Registered Nurses
+OCC10LY,3256,Nurse anesthetists
+OCC10LY,3258,Nurse practitioners and nurse midwives
+OCC10LY,3260,"Health Diagnosing and Treating Practitioners, All Other"
+OCC10LY,3300,Clinical Laboratory Technologists and Technicians
+OCC10LY,3310,Dental Hygienists
+OCC10LY,3320,Diagnostic Related Technologists and Technicians
+OCC10LY,3400,Emergency Medical Technicians and Paramedics
+OCC10LY,3420,Health Practitioner Support Technologists and Technicians
+OCC10LY,3500,Licensed Practical and Licensed Vocational Nurses
+OCC10LY,3510,Medical Records and Health Information Technicians
+OCC10LY,3520,"Opticians, Dispensing"
+OCC10LY,3535,Miscellaneous Health Technologists and Technicians
+OCC10LY,3540,Other Healthcare Practitioners and Technical Occupations
+OCC10LY,3600,"Nursing, Psychiatric, and Home Health Aides"
+OCC10LY,3610,Occupational Therapy Assistants and Aides
+OCC10LY,3620,Physical Therapist Assistants and Aides
+OCC10LY,3630,Massage Therapists
+OCC10LY,3640,Dental Assistants
+OCC10LY,3645,Medical Assistants
+OCC10LY,3646,Medical transcriptionists
+OCC10LY,3647,Pharmacy aides
+OCC10LY,3648,Veterinary assistants and laboratory animal caretakers
+OCC10LY,3649,Phlebotomists
+OCC10LY,3655,"Healthcare support workers, all other, including medical equipment preparers"
+OCC10LY,3700,First-Line Supervisors of Correctional Officers
+OCC10LY,3710,First-Line Supervisors of Police and Detectives
+OCC10LY,3720,First-Line Supervisors of Fire Fighting and Prevention Workers
+OCC10LY,3730,"First-Line Supervisors of Protective Service Workers, All Other"
+OCC10LY,3740,Firefighters
+OCC10LY,3750,Fire Inspectors
+OCC10LY,3800,"Bailiffs, Correctional Officers, and Jailers"
+OCC10LY,3820,Detectives and Criminal Investigators
+OCC10LY,3840,Miscellaneous law enforcement workers
+OCC10LY,3850,Police officers
+OCC10LY,3900,Animal Control Workers
+OCC10LY,3910,Private Detectives and Investigators
+OCC10LY,3930,Security Guards and Gaming Surveillance Officers
+OCC10LY,3940,Crossing Guards
+OCC10LY,3945,Transportation security screeners
+OCC10LY,3955,"Lifeguards and Other Recreational, and All Other Protective Service Workers"
+OCC10LY,4000,Chefs and Head Cooks
+OCC10LY,4010,First-Line Supervisors of Food Preparation and Serving Workers
+OCC10LY,4020,Cooks
+OCC10LY,4030,Food Preparation Workers
+OCC10LY,4040,Bartenders
+OCC10LY,4050,"Combined Food Preparation and Serving Workers, Including Fast Food"
+OCC10LY,4060,"Counter Attendants, Cafeteria, Food Concession, and Coffee Shop"
+OCC10LY,4110,Waiters and Waitresses
+OCC10LY,4120,"Food Servers, Nonrestaurant"
+OCC10LY,4130,"Miscellaneous food preparation and serving related workers, including dining room and cafeteria attendants and bartender helpers"
+OCC10LY,4140,Dishwashers
+OCC10LY,4150,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop"
+OCC10LY,4200,First-Line Supervisors of Housekeeping and Janitorial Workers
+OCC10LY,4210,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers"
+OCC10LY,4220,Janitors and Building Cleaners
+OCC10LY,4230,Maids and housekeeping cleaners
+OCC10LY,4240,Pest Control Workers
+OCC10LY,4250,Grounds Maintenance Workers
+OCC10LY,4300,First-Line Supervisors of Gaming Workers
+OCC10LY,4320,First-Line Supervisors of Personal Service Workers
+OCC10LY,4340,Animal Trainers
+OCC10LY,4350,Nonfarm Animal Caretakers
+OCC10LY,4400,Gaming Services Workers
+OCC10LY,4410,Motion Picture Projectionists
+OCC10LY,4420,"Ushers, Lobby Attendants, and Ticket Takers"
+OCC10LY,4430,Miscellaneous Entertainment Attendants and Related Workers
+OCC10LY,4460,Embalmers and Funeral Attendants
+OCC10LY,4465,"Morticians, undertakers, and funeral directors"
+OCC10LY,4500,Barbers
+OCC10LY,4510,"Hairdressers, Hairstylists, and Cosmetologists"
+OCC10LY,4520,Miscellaneous Personal Appearance Workers
+OCC10LY,4530,"Baggage Porters, Bellhops, and Concierges"
+OCC10LY,4540,Tour and Travel Guides
+OCC10LY,4600,Childcare Workers
+OCC10LY,4610,Personal Care Aides
+OCC10LY,4620,Recreation and Fitness Workers
+OCC10LY,4640,Residential Advisors
+OCC10LY,4650,"Personal Care and Service Workers, All Other"
+OCC10LY,4700,First-Line Supervisors of Retail Sales Workers
+OCC10LY,4710,First-Line Supervisors of Non-Retail Sales Workers
+OCC10LY,4720,Cashiers
+OCC10LY,4740,Counter and Rental Clerks
+OCC10LY,4750,Parts Salespersons
+OCC10LY,4760,Retail Salespersons
+OCC10LY,4800,Advertising Sales Agents
+OCC10LY,4810,Insurance Sales Agents
+OCC10LY,4820,"Securities, Commodities, and Financial Services Sales Agents"
+OCC10LY,4830,Travel Agents
+OCC10LY,4840,"Sales Representatives, Services, All Other"
+OCC10LY,4850,"Sales Representatives, Wholesale and Manufacturing"
+OCC10LY,4900,"Models, Demonstrators, and Product Promoters"
+OCC10LY,4920,Real Estate Brokers and Sales Agents
+OCC10LY,4930,Sales Engineers
+OCC10LY,4940,Telemarketers
+OCC10LY,4950,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers"
+OCC10LY,4965,"Sales and Related Workers, All Other"
+OCC10LY,5000,First-Line Supervisors of Office and Administrative Support Workers
+OCC10LY,5010,"Switchboard Operators, Including Answering Service"
+OCC10LY,5020,Telephone Operators
+OCC10LY,5030,"Communications Equipment Operators, All Other"
+OCC10LY,5100,Bill and Account Collectors
+OCC10LY,5110,Billing and Posting Clerks
+OCC10LY,5120,"Bookkeeping, Accounting, and Auditing Clerks"
+OCC10LY,5130,Gaming Cage Workers
+OCC10LY,5140,Payroll and Timekeeping Clerks
+OCC10LY,5150,Procurement Clerks
+OCC10LY,5160,Tellers
+OCC10LY,5165,"Financial clerks, all other"
+OCC10LY,5200,Brokerage Clerks
+OCC10LY,5220,"Court, Municipal, and License Clerks"
+OCC10LY,5230,"Credit Authorizers, Checkers, and Clerks"
+OCC10LY,5240,Customer Service Representatives
+OCC10LY,5250,"Eligibility Interviewers, Government Programs"
+OCC10LY,5260,File Clerks
+OCC10LY,5300,"Hotel, Motel, and Resort Desk Clerks"
+OCC10LY,5310,"Interviewers, Except Eligibility and Loan"
+OCC10LY,5320,"Library Assistants, Clerical"
+OCC10LY,5330,Loan Interviewers and Clerks
+OCC10LY,5340,New Accounts Clerks
+OCC10LY,5350,Correspondence clerks and order clerks
+OCC10LY,5360,"Human resources assistants, except payroll and timekeeping"
+OCC10LY,5400,Receptionists and Information Clerks
+OCC10LY,5410,Reservation and Transportation Ticket Agents and Travel Clerks
+OCC10LY,5420,"Information and Record Clerks, All Other"
+OCC10LY,5500,Cargo and Freight Agents
+OCC10LY,5510,Couriers and Messengers
+OCC10LY,5520,Dispatchers
+OCC10LY,5530,"Meter Readers, Utilities"
+OCC10LY,5540,Postal Service Clerks
+OCC10LY,5550,Postal Service Mail Carriers
+OCC10LY,5560,"Postal Service Mail Sorters, Processors, and Processing Machine Operators"
+OCC10LY,5600,"Production, Planning, and Expediting Clerks"
+OCC10LY,5610,"Shipping, Receiving, and Traffic Clerks"
+OCC10LY,5620,Stock Clerks and Order Fillers
+OCC10LY,5630,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping"
+OCC10LY,5700,Secretaries and Administrative Assistants
+OCC10LY,5800,Computer Operators
+OCC10LY,5810,Data Entry Keyers
+OCC10LY,5820,Word Processors and Typists
+OCC10LY,5840,Insurance Claims and Policy Processing Clerks
+OCC10LY,5850,"Mail Clerks and Mail Machine Operators, Except Postal Service"
+OCC10LY,5860,"Office Clerks, General"
+OCC10LY,5900,"Office Machine Operators, Except Computer"
+OCC10LY,5910,Proofreaders and Copy Markers
+OCC10LY,5920,Statistical Assistants
+OCC10LY,5940,"Miscellaneous office and administrative support workers, including desktop publishers"
+OCC10LY,6005,"First-line supervisors of farming, fishing, and forestry workers"
+OCC10LY,6010,Agricultural Inspectors
+OCC10LY,6040,"Graders and Sorters, Agricultural Products"
+OCC10LY,6050,"Miscellaneous agricultural workers, including animal breeders"
+OCC10LY,6100,Fishing and hunting workers
+OCC10LY,6120,Forest and Conservation Workers
+OCC10LY,6130,Logging Workers
+OCC10LY,6200,First-Line Supervisors of Construction Trades and Extraction Workers
+OCC10LY,6210,Boilermakers
+OCC10LY,6220,"Brickmasons, blockmasons, stonemasons, and reinforcing iron and rebar workers"
+OCC10LY,6230,Carpenters
+OCC10LY,6240,"Carpet, Floor, and Tile Installers and Finishers"
+OCC10LY,6250,"Cement Masons, Concrete Finishers, and Terrazzo Workers"
+OCC10LY,6260,Construction Laborers
+OCC10LY,6300,"Paving, Surfacing, and Tamping Equipment Operators"
+OCC10LY,6320,"Construction equipment operators except paving, surfacing, and tamping equipment operators"
+OCC10LY,6330,"Drywall Installers, Ceiling Tile Installers, and Tapers"
+OCC10LY,6355,Electricians
+OCC10LY,6360,Glaziers
+OCC10LY,6400,Insulation Workers
+OCC10LY,6420,Painters and paperhangers
+OCC10LY,6440,"Pipelayers, Plumbers, Pipefitters, and Steamfitters"
+OCC10LY,6460,Plasterers and Stucco Masons
+OCC10LY,6515,Roofers
+OCC10LY,6520,Sheet Metal Workers
+OCC10LY,6530,Structural Iron and Steel Workers
+OCC10LY,6600,"Helpers, Construction Trades"
+OCC10LY,6660,Construction and Building Inspectors
+OCC10LY,6700,Elevator Installers and Repairers
+OCC10LY,6710,Fence Erectors
+OCC10LY,6720,Hazardous Materials Removal Workers
+OCC10LY,6730,Highway Maintenance Workers
+OCC10LY,6740,Rail-Track Laying and Maintenance Equipment Operators
+OCC10LY,6765,"Miscellaneous construction workers, including solar photovoltaic installers, septic tank servicers and sewer pipe cleaners"
+OCC10LY,6800,"Derrick, rotary drill, and service unit operators, and roustabouts, oil, gas, and mining"
+OCC10LY,6820,"Earth Drillers, Except Oil and Gas"
+OCC10LY,6830,"Explosives Workers, Ordnance Handling Experts, and Blasters"
+OCC10LY,6840,Mining Machine Operators
+OCC10LY,6940,"Miscellaneous extraction workers, including roof bolters and helpers"
+OCC10LY,7000,"First-Line Supervisors of Mechanics, Installers, and Repairers"
+OCC10LY,7010,"Computer, Automated Teller, and Office Machine Repairers"
+OCC10LY,7020,Radio and Telecommunications Equipment Installers and Repairers
+OCC10LY,7030,Avionics Technicians
+OCC10LY,7040,"Electric Motor, Power Tool, and Related Repairers"
+OCC10LY,7100,"Electrical and electronics repairers, transportation equipment, and industrial and utility"
+OCC10LY,7110,"Electronic Equipment Installers and Repairers, Motor Vehicles"
+OCC10LY,7120,Electronic Home Entertainment Equipment Installers and Repairers
+OCC10LY,7130,Security and Fire Alarm Systems Installers
+OCC10LY,7140,Aircraft Mechanics and Service Technicians
+OCC10LY,7150,Automotive Body and Related Repairers
+OCC10LY,7160,Automotive Glass Installers and Repairers
+OCC10LY,7200,Automotive Service Technicians and Mechanics
+OCC10LY,7210,Bus and Truck Mechanics and Diesel Engine Specialists
+OCC10LY,7220,Heavy Vehicle and Mobile Equipment Service Technicians and Mechanics
+OCC10LY,7240,Small Engine Mechanics
+OCC10LY,7260,"Miscellaneous Vehicle and Mobile Equipment Mechanics, Installers, and Repairers"
+OCC10LY,7300,Control and Valve Installers and Repairers
+OCC10LY,7315,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers"
+OCC10LY,7320,Home Appliance Repairers
+OCC10LY,7330,Industrial and Refractory Machinery Mechanics
+OCC10LY,7340,"Maintenance and Repair Workers, General"
+OCC10LY,7350,"Maintenance Workers, Machinery"
+OCC10LY,7360,Millwrights
+OCC10LY,7410,Electrical Power-Line Installers and Repairers
+OCC10LY,7420,Telecommunications Line Installers and Repairers
+OCC10LY,7430,Precision Instrument and Equipment Repairers
+OCC10LY,7510,"Coin, Vending, and Amusement Machine Servicers and Repairers"
+OCC10LY,7540,Locksmiths and Safe Repairers
+OCC10LY,7560,Riggers
+OCC10LY,7610,"Helpers--Installation, Maintenance, and Repair Workers"
+OCC10LY,7630,"Miscellaneous installation, maintenance, and repair workers, including wind turbine service technicians"
+OCC10LY,7700,First-Line Supervisors of Production and Operating Workers
+OCC10LY,7710,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers"
+OCC10LY,7720,"Electrical, Electronics, and Electromechanical Assemblers"
+OCC10LY,7730,Engine and Other Machine Assemblers
+OCC10LY,7740,Structural Metal Fabricators and Fitters
+OCC10LY,7750,Miscellaneous Assemblers and Fabricators
+OCC10LY,7800,Bakers
+OCC10LY,7810,"Butchers and Other Meat, Poultry, and Fish Processing Workers"
+OCC10LY,7830,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders"
+OCC10LY,7840,Food Batchmakers
+OCC10LY,7850,Food Cooking Machine Operators and Tenders
+OCC10LY,7855,"Food processing workers, all other"
+OCC10LY,7900,Computer Control Programmers and Operators
+OCC10LY,7920,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic"
+OCC10LY,7930,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic"
+OCC10LY,7940,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic"
+OCC10LY,7950,"Machine tool cutting setters, operators, and tenders, metal and plastic"
+OCC10LY,8030,Machinists
+OCC10LY,8040,"Metal Furnace Operators, Tenders, Pourers, and Casters"
+OCC10LY,8100,"Model makers, patternmakers, and molding machine setters, metal and plastic"
+OCC10LY,8130,Tool and Die Makers
+OCC10LY,8140,"Welding, Soldering, and Brazing Workers"
+OCC10LY,8220,"Miscellaneous metal workers and plastic workers, including multiple machine tool setters"
+OCC10LY,8250,Prepress Technicians and Workers
+OCC10LY,8255,Printing Press Operators
+OCC10LY,8256,Print Binding and Finishing Workers
+OCC10LY,8300,Laundry and Dry-Cleaning Workers
+OCC10LY,8310,"Pressers, Textile, Garment, and Related Materials"
+OCC10LY,8320,Sewing Machine Operators
+OCC10LY,8330,Shoe and leather workers
+OCC10LY,8350,"Tailors, Dressmakers, and Sewers"
+OCC10LY,8400,"Textile bleaching and dyeing, and cutting machine setters, operators, and tenders"
+OCC10LY,8410,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders"
+OCC10LY,8420,"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders"
+OCC10LY,8450,Upholsterers
+OCC10LY,8460,"Miscellaneous textile, apparel, and furnishings workers except upholsterers"
+OCC10LY,8500,Cabinetmakers and Bench Carpenters
+OCC10LY,8510,Furniture Finishers
+OCC10LY,8530,"Sawing Machine Setters, Operators, and Tenders, Wood"
+OCC10LY,8540,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing"
+OCC10LY,8550,"Miscellaneous woodworkers, including model makers and patternmakers"
+OCC10LY,8600,"Power Plant Operators, Distributors, and Dispatchers"
+OCC10LY,8610,Stationary Engineers and Boiler Operators
+OCC10LY,8620,Water and Wastewater Treatment Plant and System Operators
+OCC10LY,8630,Miscellaneous Plant and System Operators
+OCC10LY,8640,"Chemical Processing Machine Setters, Operators, and Tenders"
+OCC10LY,8650,"Crushing, Grinding, Polishing, Mixing, and Blending Workers"
+OCC10LY,8710,Cutting Workers
+OCC10LY,8720,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders"
+OCC10LY,8730,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders"
+OCC10LY,8740,"Inspectors, Testers, Sorters, Samplers, and Weighers"
+OCC10LY,8750,Jewelers and Precious Stone and Metal Workers
+OCC10LY,8760,"Medical, Dental, and Ophthalmic Laboratory Technicians"
+OCC10LY,8800,Packaging and Filling Machine Operators and Tenders
+OCC10LY,8810,Painting Workers
+OCC10LY,8830,Photographic Process Workers and Processing Machine Operators
+OCC10LY,8850,Adhesive Bonding Machine Operators and Tenders
+OCC10LY,8910,Etchers and Engravers
+OCC10LY,8920,"Molders, Shapers, and Casters, Except Metal and Plastic"
+OCC10LY,8930,"Paper Goods Machine Setters, Operators, and Tenders"
+OCC10LY,8940,Tire Builders
+OCC10LY,8950,Helpers--Production Workers
+OCC10LY,8965,"Miscellaneous production workers, including semiconductor processors"
+OCC10LY,9000,Supervisors of Transportation and Material Moving Workers
+OCC10LY,9030,Aircraft Pilots and Flight Engineers
+OCC10LY,9040,Air Traffic Controllers and Airfield Operations Specialists
+OCC10LY,9050,Flight Attendants
+OCC10LY,9110,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians"
+OCC10LY,9120,Bus Drivers
+OCC10LY,9130,Driver/Sales Workers and Truck Drivers
+OCC10LY,9140,Taxi Drivers and Chauffeurs
+OCC10LY,9150,"Motor Vehicle Operators, All Other"
+OCC10LY,9200,Locomotive Engineers and Operators
+OCC10LY,9240,Railroad Conductors and Yardmasters
+OCC10LY,9260,"Subway, streetcar, and other rail transportation workers"
+OCC10LY,9300,"Sailors and marine oilers, and ship engineers"
+OCC10LY,9310,Ship and Boat Captains and Operators
+OCC10LY,9350,Parking Lot Attendants
+OCC10LY,9360,Automotive and Watercraft Service Attendants
+OCC10LY,9410,Transportation Inspectors
+OCC10LY,9415,"Transportation attendants, except flight attendants"
+OCC10LY,9420,"Miscellaneous transportation workers, including bridge and lock tenders and traffic technicians"
+OCC10LY,9510,Crane and Tower Operators
+OCC10LY,9520,"Dredge, Excavating, and Loading Machine Operators"
+OCC10LY,9560,"Conveyor operators and tenders, and hoist and winch operators"
+OCC10LY,9600,Industrial Truck and Tractor Operators
+OCC10LY,9610,Cleaners of Vehicles and Equipment
+OCC10LY,9620,"Laborers and Freight, Stock, and Material Movers, Hand"
+OCC10LY,9630,Machine Feeders and Offbearers
+OCC10LY,9640,"Packers and Packagers, Hand"
+OCC10LY,9650,Pumping Station Operators
+OCC10LY,9720,Refuse and Recyclable Material Collectors
+OCC10LY,9750,"Miscellaneous material moving workers, including mine shuttle car operators, and tank car, truck, and ship loaders"
+OCC10LY,9800,Military Officer Special and Tactical Operations Leaders
+OCC10LY,9810,First-Line Enlisted Military Supervisors
+OCC10LY,9820,Military Enlisted Tactical Operations and Air/Weapons Specialists and Crew Members
+OCC10LY,9830,"Military, Rank Not Specified"
+OCC10LY,9999,NIU
+FULLPART,0,NIU
+FULLPART,1,Full-time
+FULLPART,2,Part-time
+FULLPART,9,Unknown
